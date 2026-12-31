@@ -1,0 +1,708 @@
+/* Basic page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B0B0D;
+    color: #F5F1E8;
+    font-family: Arial, sans-serif;
+}
+/* Navigation Bar */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 80px;
+
+    border-bottom: 1px solid #252525;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.logo span {
+    color: #C6A96C;
+}
+
+/* Navigation Links */
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #999999;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C6A96C;
+}
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+/* Subtitle */
+
+.subtitle {
+    color: #C6A96C;
+
+    font-size: 11px;
+    letter-spacing: 5px;
+
+    margin-bottom: 30px;
+}
+
+/* Main Heading */
+
+.hero h1 {
+    font-size: 65px;
+
+    font-weight: 400;
+
+    letter-spacing: 5px;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    color: #C6A96C;
+}
+
+/* Description */
+
+.description {
+    color: #999999;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+    line-height: 2;
+
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+/* Button */
+
+.hero-btn {
+    text-decoration: none;
+
+    color: #C6A96C;
+
+    border: 1px solid #C6A96C;
+
+    padding: 16px 35px;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #C6A96C;
+    color: #0B0B0D;
+}
+/* About Section */
+
+.about {
+    background-color: #151518;
+
+    padding: 120px 15%;
+
+    text-align: center;
+}
+
+/* Section Label */
+
+.about-label {
+    color: #C6A96C;
+
+    font-size: 11px;
+    letter-spacing: 4px;
+
+    margin-bottom: 35px;
+}
+
+/* Heading */
+
+.about h2 {
+    font-size: 42px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+
+.about h2 span {
+    color: #C6A96C;
+}
+
+/* Description */
+
+.about-text {
+    max-width: 600px;
+
+    margin: 30px auto;
+
+    color: #999999;
+
+    font-size: 14px;
+    line-height: 2.2;
+}
+
+/* Decorative Line */
+
+.about-line {
+    width: 60px;
+    height: 1px;
+
+    background-color: #C6A96C;
+
+    margin: 40px auto;
+}
+
+/* Signature */
+
+.about-signature {
+    color: #C6A96C;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+/* Projects Section */
+
+.projects {
+    padding: 120px 8%;
+    text-align: center;
+}
+
+/* Label */
+
+.projects-label {
+    color: #C6A96C;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+/* Heading */
+
+.projects h2 {
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.projects h2 span {
+    color: #C6A96C;
+}
+
+/* Description */
+
+.projects-description {
+    color: #999999;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Project Layout */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 65px;
+}
+
+/* Project Cards */
+
+.project-card {
+    text-align: left;
+}
+
+.project-image {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.4s;
+}
+
+.project-image span {
+    font-size: 55px;
+    color: #C6A96C;
+    font-family: Georgia, serif;
+}
+
+.image-one {
+    background: #191919;
+}
+
+.image-two {
+    background: #202020;
+}
+
+.image-three {
+    background: #171717;
+}
+
+/* Hover Effect */
+
+.project-card:hover .project-image {
+    transform: translateY(-8px);
+}
+
+/* Project Information */
+
+.project-card h3 {
+    color: #F5F1E8;
+    font-size: 17px;
+    font-weight: 400;
+    margin-top: 22px;
+}
+
+.project-card p {
+    color: #999999;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    color: #C6A96C;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 22px;
+}
+/* Contact Section */
+
+.contact {
+    background-color: #151518;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.contact-label {
+    color: #C6A96C;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.contact h2 {
+    font-size: 45px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+
+.contact h2 span {
+    color: #C6A96C;
+}
+
+.contact-description {
+    color: #999999;
+    font-size: 13px;
+    line-height: 2;
+    margin: 25px auto 35px;
+    max-width: 450px;
+}
+
+.contact-button {
+    display: inline-block;
+    text-decoration: none;
+    color: #C6A96C;
+    border: 1px solid #C6A96C;
+    padding: 17px 35px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #C6A96C;
+    color: #0B0B0D;
+}
+
+/* Footer */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 8%;
+
+    background-color: #0B0B0D;
+
+    border-top: 1px solid #252525;
+}
+
+footer p {
+    color: #777777;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+/* TABLET RESPONSIVENESS */
+@media (max-width: 850px) {
+    header {
+        padding: 25px 30px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .projects {
+        padding: 90px 30px;
+    }
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 15px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .about {
+        padding: 80px 25px;
+    }
+
+    .about h2 {
+        font-size: 30px;
+    }
+
+    .projects {
+        padding: 80px 25px;
+    }
+
+    .projects h2 {
+        font-size: 32px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 220px;
+    }
+
+    .contact {
+        padding: 80px 25px;
+    }
+
+    .contact h2 {
+        font-size: 34px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+/* SMOOTH SCROLLING */
+html {
+    scroll-behavior: smooth;
+}
+
+/* HERO ANIMATION */
+.hero {
+    animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* NAVIGATION HOVER */
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #C6A96C;
+}
+
+/* BUTTON HOVER */
+.hero-btn,
+.contact-button {
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover,
+.contact-button:hover {
+    background-color: #C6A96C;
+    color: #0B0B0D;
+    transform: translateY(-3px);
+}
+
+/* PROJECT CARD HOVER */
+.project-card {
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* PROJECT IMAGE HOVER */
+.project-image {
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.02);
+}
+
+/* GOLD TEXT TRANSITION */
+h1 span,
+h2 span {
+    transition: color 0.4s ease;
+}
+/* PREMIUM PROJECT VISUALS */
+
+.project-image {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(198, 169, 108, 0.15);
+}
+
+/* PROJECT ONE */
+.image-one {
+    background:
+        radial-gradient(circle at 70% 30%, #8d754b, transparent 35%),
+        linear-gradient(135deg, #29231b, #111113);
+}
+
+.image-one::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border: 1px solid #C6A96C;
+    border-radius: 50%;
+    top: 35px;
+    right: 35px;
+    box-shadow: 0 0 35px rgba(198, 169, 108, 0.2);
+}
+
+/* PROJECT TWO */
+.image-two {
+    background:
+        radial-gradient(circle at 30% 40%, #77716a, transparent 35%),
+        linear-gradient(135deg, #33302c, #151515);
+}
+
+.image-two::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 170px;
+    border: 1px solid #C6A96C;
+    transform: rotate(35deg);
+    top: 30px;
+    right: 55px;
+}
+
+/* PROJECT THREE */
+.image-three {
+    background:
+        radial-gradient(circle at 70% 40%, #66563b, transparent 35%),
+        linear-gradient(135deg, #25221d, #101010);
+}
+
+.image-three::before {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border: 1px solid #C6A96C;
+    border-radius: 50%;
+    top: 35px;
+    right: 45px;
+    box-shadow: 0 0 0 15px rgba(198, 169, 108, 0.08),
+                0 0 0 30px rgba(198, 169, 108, 0.04);
+}
+
+/* PROJECT NUMBERS */
+.project-image span {
+    position: relative;
+    z-index: 2;
+    color: #C6A96C;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+/* LUXURY TYPOGRAPHY */
+
+body {
+    font-family: Arial, sans-serif;
+    letter-spacing: 0.3px;
+}
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.hero h1 {
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.about h2,
+.projects h2,
+.contact h2 {
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+}
+
+.subtitle,
+.about-label,
+.projects-label,
+.contact-label {
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+nav a {
+    letter-spacing: 1px;
+}
+/* LUXURY DETAIL ACCENTS */
+
+.about h2,
+.projects h2 {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 18px;
+}
+
+.about h2::after,
+.projects h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 45px;
+    height: 1px;
+    background: #C6A96C;
+}
+
+/* PROJECT CARD DETAILS */
+
+.project-card {
+    padding-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #F5F1E8;
+    transition: color 0.3s ease;
+}
+
+.project-card:hover h3 {
+    color: #C6A96C;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #C6A96C;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: letter-spacing 0.3s ease;
+}
+
+.project-card a:hover {
+    letter-spacing: 3px;
+}
+
+/* SUBTLE SECTION DIVIDERS */
+
+.about,
+.projects,
+.contact {
+    border-top: 1px solid rgba(198, 169, 108, 0.12);
+}
